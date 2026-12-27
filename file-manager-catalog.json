@@ -1,4 +1,3 @@
-
 {
   "version": 1,
   "files": [
@@ -21,10 +20,22 @@
       "url": "https://spdflashtool.com/wp-content/uploads/SPD_Upgrade_Tool_R27.25.4601.zip"
     },
     {
-  "brand": "AI+",
-  "model": "AI PULSE 2 4G",
-  "filename": "AI+_Pulse_2_4G.zip",
-  "url": "https://github.com/vikash649/FILES/releases/download/ASA/AI%2B_Pulse_2_4G.zip"
-}
+      "brand": "AI+",
+      "model": "AI PULSE 2 4G",
+      "filename": "AI+_Pulse_2_4G.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/AI%2B_Pulse_2_4G.zip"
+    },
+    {
+      "brand": "AI+",
+      "model": "AI+ NOVA 2 NEO 5G",
+      "filename": "Ai+.Nova.2.Neo.5G.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/Ai+.Nova.2.Neo.5G.zip"
+    },
+    {
+      "brand": "TOOL",
+      "model": "SP FLASH TOOL",
+      "filename": "SP_Flash_Tool_V6.2404_Win.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/SP_Flash_Tool_V6.2404_Win.zip"
+    }
   ]
 }
