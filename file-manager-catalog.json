@@ -42,6 +42,12 @@
       "model": "SPRD DRIVER",
       "filename": "SPD_Driver_R4.24.2705.zip",
       "url": "https://spreadtrumdriver.com/wp-content/uploads/SPD_Driver_R4.24.2705.zip"
+    },
+    {
+      "brand": "DRIVER",
+      "model": "MTK DRIVER",
+      "filename": "MTK.DRIVER.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/MTK.DRIVER.zip"
     }
   ]
 }
