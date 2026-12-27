@@ -1,0 +1,24 @@
+
+{
+  "version": 1,
+  "files": [
+    {
+      "brand": "AI+",
+      "model": "NOVA 2 5G",
+      "filename": "AI.PLUS.NOVA.2.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/AI.PLUS.NOVA.2.zip"
+    },
+    {
+      "brand": "AI+",
+      "model": "AI+ PULSE 1 4G",
+      "filename": "Ai+.Pulse.1.4G.com.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/Ai%2B.Pulse.1.4G.com.zip"
+    },
+    {
+      "brand": "TOOL",
+      "model": "SPD FLASH TOOL",
+      "filename": "SPD_Upgrade_Tool_R27.25.4601.zip",
+      "url": "https://spdflashtool.com/wp-content/uploads/SPD_Upgrade_Tool_R27.25.4601.zip"
+    }
+  ]
+}
