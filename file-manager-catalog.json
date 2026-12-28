@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "files": [
@@ -48,6 +49,12 @@
       "model": "MTK DRIVER",
       "filename": "MTK.DRIVER.zip",
       "url": "https://github.com/vikash649/FILES/releases/download/ASA/MTK.DRIVER.zip"
+    },
+    {
+      "brand": "AI+",
+      "model": "AI+ NOVA 2 PRO 5G MTK",
+      "filename": "Ai+.Nova.2.Pro.MTK.zip",
+      "url": "https://github.com/vikash649/FILES/releases/download/ASA/Ai+.Nova.2.Pro.MTK.zip"
     }
   ]
 }
